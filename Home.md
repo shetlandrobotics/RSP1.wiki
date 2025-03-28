@@ -1,4 +1,4 @@
-# Intelligent Sinker Probe Wiki
+# Research Sinker Probe version 1 (RSP1)
 
 Welcome to the Intelligent Sinker Probe wiki! This space is dedicated to providing comprehensive information about the Intelligent Sinker Probe project, owned by Shetland Robotics. Here, you'll find details about the project, its features, usage, and how you can contribute.
 
